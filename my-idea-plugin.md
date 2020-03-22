@@ -1,3 +1,3 @@
-MarkDown Navigator
-lombok
-save action
+* MarkDown Navigator
+* lombok
+* save action
